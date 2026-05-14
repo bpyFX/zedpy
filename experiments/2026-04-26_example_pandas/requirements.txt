@@ -1,0 +1,2 @@
+# Per-experiment dependencies for 2026-04-26_example_pandas
+pandas>=2.0.0
